@@ -28,3 +28,15 @@ This project focuses on analyzing the Global Superstore dataset using Power BI t
 
 ## 🚀 Outcome
 Developed a dynamic and user-friendly dashboard that helps stakeholders understand business performance and make informed decisions based on data insights.
+
+##🔹 Author
+
+Akshay Patil B.Sc. Computer Science | Aspiring Data Analyst
+
+##🔹 Contact
+
+📧 Email: akshaypatil11712@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/akshay-patil2403/
+
+💻 GitHub: https://github.com/akshaypatil111712-dotcom/
